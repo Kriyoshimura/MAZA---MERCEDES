@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mercedes-Benz - Product</title>
+    <link rel="stylesheet" href="common.css">
+    <link rel="stylesheet" href="style-product.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="mb-star_n_2d_3cweb.svg" alt="Mercedes-Benz Logo">
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="product.html" class="active">Product</a></li>
+            </ul>
+            <div class="hamburger" onclick="toggleMenu()">&#9776;</div>
+        </nav>
+    </header>
+
+    <section class="categories">
+        <h2>Product Categories</h2>
+        <ul>
+            <li><a href="#sedan">Sedan</a></li>
+            <li><a href="#suv">SUV</a></li>
+            <li><a href="#electric">Electric</a></li>
+        </ul>
+    </section>
+
+    <section class="catalog">
+        <h2>Our Catalog</h2>
+        <div class="product-grid">
+            <div class="product-card" onclick="showModal('C-Class', 'Luxury Sedan with advanced tech.')">
+                <img src="c-class_w206_page-banner_1920x1074.jpg" alt="C-Class">
+                <h3>C-Class</h3>
+                <p>Luxury Sedan</p>
+            </div>
+            <div class="product-card" onclick="showModal('G-Class', 'Iconic off-road vehicle.')">
+                <img src="g500_mainbanner_2500x1456.png" alt="G-Class">
+                <h3>G-Class</h3>
+                <p>Off-Road Icon</p>
+            </div>
+            <div class="product-card" onclick="showModal('EQS', 'All-electric luxury sedan.')">
+                <img src="eqs-suv__mainbanner_1920x1118.png" alt="EQS">
+                <h3>EQS</h3>
+                <p>Electric Luxury</p>
+            </div>
+            <div class="product-card" onclick="showModal('S-Class', 'Ultimate comfort and prestige.')">
+                <img src="s-class_mainbanner_2500x1456.png" alt="S-Class">
+                <h3>S-Class</h3>
+                <p>Ultimate Comfort</p>
+            </div>
+            <div class="product-card" onclick="showModal('GLE', 'Versatile SUV for all terrains.')">
+                <img src="maybach-s-class_mainbanner_2500x1456.png" alt="GLE">
+                <h3>GLE</h3>
+                <p>Premium SUV</p>
+            </div>
+            <div class="product-card" onclick="showModal('A-Class', 'Compact hatchback with style.')">
+                <img src="gle_mainbanner_2500x1456.png" alt="A-Class">
+                <h3>A-Class</h3>
+                <p>Compact Hatchback</p>
+            </div>
+        </div>
+    </section>
+
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <h2 id="modal-title"></h2>
+            <p id="modal-desc"></p>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <p>Contact: 123 Mercedes Street, Stuttgart, Germany | Phone: +49 123 456 789</p>
+            <div class="social-links">
+                <a href="#">Facebook</a> | <a href="#">Twitter</a> | <a href="#">Instagram</a>
+            </div>
+            <p>&copy; 2023 Mercedes-Benz. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

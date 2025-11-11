@@ -1,0 +1,28 @@
+/* Title */
+.title {
+    padding: 4rem 2rem;
+    text-align: center;
+    background-color: #f0f0f0;
+    margin-top: 80px; /* Offset untuk header */
+}
+
+.title h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+/* Content */
+.content {
+    padding: 2rem;
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: #fff;
+}
+
+.content h2 {
+    margin-bottom: 1rem;
+}
+
+.content p {
+    margin-bottom: 1.5rem;
+}
